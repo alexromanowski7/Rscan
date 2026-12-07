@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+
+# Large datasets (regenerate / download separately)
+data/RDD_SPLIT/
+data/RSRD-dense/
+data/RDD_SEG/*/images/
+data/RDD_SEG/**/labels.cache
+data/images/
+data/labels/
+
+# Training checkpoints (keep best/last via negation below)
+runs/**/weights/epoch*.pt
+runs/detect/rdd_predict/
+runs/detect/4dziury/
+runs/segment/rdd_seg_predict/
+runs/pipeline/**/vis/
+runs/pipeline/test_exp1-5/
+runs/pipeline/test_exp1-5_auto/
+runs/pipeline/test_exp1-5_calib/
+runs/pipeline/rozne/
+runs/pipeline/stalawysokosc085/
+runs/pipeline/dziury/
+runs/pipeline/inzi/
+runs/pipeline/ubytki/
+
+# Local caches / temp
+*.cache
+.pytest_cache/
+.DS_Store
+Thumbs.db

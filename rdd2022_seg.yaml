@@ -1,0 +1,7 @@
+path: /home/s197801/raid/inż/data/RDD_SEG
+train: train/images
+val: val/images
+test: test/images
+
+names:
+  0: D40  

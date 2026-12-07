@@ -1,0 +1,6 @@
+{
+  "scale": 0.3581601108919602,
+  "shift": -0.06478007104025778,
+  "model": "depth-anything/Depth-Anything-V2-Metric-Outdoor-Large-hf",
+  "n_points": 1500000
+}
